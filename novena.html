@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Cuenta Novena de Navidad</title>
+  <link rel="stylesheet" href="novena.css">
+</head>
+<body>
+
+<div id="loaderHeader">
+  <div id="barraHeader"></div>
+</div>
+
+<button id="btnNovena">Ver día de novena</button>
+
+<div id="pantallaContador">
+  <div class="tituloCaja">Novenas de Navidad</div>
+
+  <p>Tiempo restante:</p>
+
+  <div id="reloj">
+    <div class="caja"><span id="days">0</span><small>días</small></div>
+    <div class="caja"><span id="hours">0</span><small>horas</small></div>
+    <div class="caja"><span id="minutes">0</span><small>minutos</small></div>
+    <div class="caja"><span id="seconds">0</span><small>segundos</small></div>
+  </div>
+</div>
+
+<div id="pantallaNovena" style="display:none;">
+
+  <div id="buscador">
+    <div class="tituloDiaCaja">Día de la novena</div>
+    <input type="number" id="diaInput" min="1" max="9">
+  </div>
+
+  <div id="resultado" style="display:none;">
+    <h2 id="tituloDia"></h2>
+    <ul id="lista"></ul>
+    <button id="volver">Volver a escoger</button>
+    <button id="volverReloj">Volver al reloj</button>
+  </div>
+
+</div>
+
+<div id="pantallaActividad" style="display:none;">
+  <h2 id="tituloActividad"></h2>
+  <p id="contenidoActividad">
+   
+  </p>
+  <button id="volverLista">Volver a actividades</button>
+</div>
+
+<script src="novena.js"></script>
+</body>
+</html>
